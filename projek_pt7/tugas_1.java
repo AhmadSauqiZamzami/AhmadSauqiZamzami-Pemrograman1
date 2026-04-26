@@ -1,4 +1,3 @@
-package projek_pt7;
 import java.util.Scanner;
 
 public class tugas_1 {
